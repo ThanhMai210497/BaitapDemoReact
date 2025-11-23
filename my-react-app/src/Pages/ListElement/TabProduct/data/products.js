@@ -1,0 +1,103 @@
+// src/pages/ListElement/Product/data/products.js
+// Handmade data cho tab Product (4 items)
+
+const BASE = import.meta.env.BASE_URL || "/";
+
+const products = [
+  {
+    id: "conan-movie-cup",
+    name: "Ly nước Conan – Phiên bản điện ảnh",
+    desc:
+      "Ly nhựa in nhân vật Conan/Đội thám tử nhí. Dung tích ~700ml, nắp kín kèm ống hút, phù hợp sưu tầm.",
+    img: `${BASE}product/drink3.jpg`,
+    gallery: [
+      `${BASE}product/conan-cup-1.jpg`,
+      `${BASE}product/conan-cup-2.jpg`,
+    ],
+    category: "Movie Merchandise",
+    provider: "Galaxy Cinema",
+    tags: ["ly-nuoc", "conan", "merch"],
+    href: "/product/conan-movie-cup",
+    price: 169000,
+    priceOriginal: 189000,
+    currency: "VND",
+    inStock: 60,
+    badge: "Hot",
+    rating: 4.7,
+    reviews: 142,
+    isActive: true,
+    createdAt: "2025-10-10",
+    updatedAt: "2025-11-06",
+  },
+  {
+    id: "dragons-lore-cup-set",
+    name: "Bộ ly ‘Bí Kíp Luyện Rồng’ (nhiều mẫu)",
+    desc:
+      "BST ly chủ đề rồng, nhiều mẫu sưu tầm. Chất liệu nhựa dày, ống hút kèm theo. Số lượng có hạn.",
+    img: `${BASE}product/drink2.jpg`,
+    gallery: [
+      `${BASE}product/dragons-cup-1.jpg`,
+      `${BASE}product/dragons-cup-2.jpg`,
+    ],
+    category: "Movie Merchandise",
+    provider: "Galaxy Cinema",
+    tags: ["ly-nuoc", "dragons", "collection"],
+    href: "/product/dragons-lore-cup-set",
+    price: 179000,
+    priceOriginal: 199000,
+    currency: "VND",
+    inStock: 45,
+    badge: "Limited",
+    rating: 4.6,
+    reviews: 97,
+    isActive: true,
+    createdAt: "2025-10-18",
+    updatedAt: "2025-11-06",
+  },
+  {
+    id: "capybara-merch-bundle",
+    name: "Capybara Merch Bundle",
+    desc:
+      "Combo Capybara siêu xinh: topper + ly 700ml + xô bắp ‘Yummy’. Phù hợp sưu tầm/làm quà tặng.",
+    img: `${BASE}product/capybara-app-co-online-min_1745917429070.jpg`,
+    gallery: [`${BASE}product/capybara-bundle-1.jpg`],
+    category: "Seasonal Merchandise",
+    provider: "Galaxy Cinema",
+    tags: ["capybara", "combo", "merch"],
+    href: "/product/capybara-merch-bundle",
+    price: 350000,
+    priceOriginal: 350000,
+    currency: "VND",
+    inStock: 32,
+    badge: "Limited",
+    rating: 4.8,
+    reviews: 130,
+    isActive: true,
+    createdAt: "2025-10-01",
+    updatedAt: "2025-11-06",
+  },
+  {
+    id: "iced-drink-trio",
+    name: "Combo 3 ly nước lạnh (tùy chọn vị)",
+    desc:
+      "Chọn 3 trong các vị: chanh, cola, dâu… Ly nhựa nắp vòm kèm đá viên. Thích hợp đi nhóm bạn.",
+    img: `${BASE}product/drink1.jpg`,
+    gallery: [`${BASE}product/iced-drink-trio-1.jpg`],
+    category: "Beverage",
+    provider: "Galaxy Cinema",
+    tags: ["beverage", "combo", "refresh"],
+    href: "/product/iced-drink-trio",
+    price: 99000,
+    priceOriginal: 120000,
+    currency: "VND",
+    inStock: 100,
+    badge: "Sale",
+    rating: 4.5,
+    reviews: 64,
+    isActive: true,
+    createdAt: "2025-11-01",
+    updatedAt: "2025-11-06",
+  },
+];
+
+export default products;
